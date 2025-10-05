@@ -1,0 +1,36 @@
+# Personal Expense Tracker
+
+A simple and intuitive React application to track and manage personal expenses.
+
+## Features
+
+### Must-Have Features
+- ✅ Add expenses with amount, date, note, and category
+- ✅ View all expenses in a clean list
+- ✅ Update existing expenses
+- ✅ Delete expenses with confirmation
+- ✅ Data persistence using localStorage
+- ✅ Basic form validation and error handling
+
+### Good-to-Have Features
+- ✅ Expense categories (Food, Transport, Bills, Shopping, Healthcare, Entertainment, Other)
+- ✅ Summary reports showing:
+  - Total amount spent
+  - Expenses grouped by category
+  - Expenses grouped by month
+- ✅ Filter expenses by category and month
+- ✅ Clean and responsive UI
+
+## How to Run
+
+### Prerequisites
+- Node.js (version 14 or higher)
+- npm or yarn
+
+### Installation
+
+1. **Clone or download the project files**
+   ```bash
+   # If using git
+   git clone <repository-url>
+   cd expense-tracker
